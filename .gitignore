@@ -7,7 +7,7 @@ pylib/
 az_py_toolset
 
 env_settings.sh
-data/
+# data/
 
 # test-*.ipynb
 
