@@ -9,7 +9,7 @@ az_py_toolset
 env_settings.sh
 data/
 
-test-*.ipynb
+# test-*.ipynb
 
 test_*.py
 
